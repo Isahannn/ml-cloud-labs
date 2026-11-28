@@ -1,0 +1,20 @@
+Вариант 2  ds=2026-09-02
+macOS-26.6-arm64-arm-64bit
+3.12.12
+pandas 2.2.3
+pyarrow 17.0.0
+OK  c120 @ 11:30:00  got=31.0  expected=31.0
+OK  c120 @ 12:00:00  got=53.0  expected=53.0
+OK  c120 @ 05:30:00  got=114.0  expected=114.0
+OK  c220 @ 12:00:00  got=10.0  expected=10.0
+OK  c320 @ 16:00:00  got=0.0  expected=0.0
+OK  c320 @ 08:00:00  got=6.0  expected=6.0
+OK  c902 @ 12:00:00  got=None  expected=None
+sha256=a2480398c4e118423386ef0cdc47f2e713ff5b6607f7e560a415d3ce0bfafbaf
+raw_step=elt staging_step=etl
+IDEMPOTENT_OK
+офлайн c120 @ 11:30 = 31.0
+онлайн последнее @ 12:00 = 53.0
+STORE_OK
+DAG_OK
+LAYERS_OK

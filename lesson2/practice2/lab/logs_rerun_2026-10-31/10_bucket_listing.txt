@@ -1,0 +1,15 @@
+        3  features/shifts/dt=2026-10-02/_SUCCESS
+     5892  features/shifts/dt=2026-10-02/by-zone.parquet
+      500  features/shifts/dt=2026-10-02/metadata.json
+        3  features/shifts/dt=2026-10-03/_SUCCESS
+     5893  features/shifts/dt=2026-10-03/by-zone.parquet
+      505  features/shifts/dt=2026-10-03/metadata.json
+  2774534  raw/shifts/dt=2026-10-02/part-0001.csv
+  2775725  raw/shifts/dt=2026-10-03/part-0001.csv
+        3  staging/shifts/dt=2026-10-02/_SUCCESS
+      868  staging/shifts/dt=2026-10-02/metadata.json
+   298686  staging/shifts/dt=2026-10-02/part-0001.parquet
+        3  staging/shifts/dt=2026-10-03/_SUCCESS
+      873  staging/shifts/dt=2026-10-03/metadata.json
+   298818  staging/shifts/dt=2026-10-03/part-0001.parquet
+objects 14

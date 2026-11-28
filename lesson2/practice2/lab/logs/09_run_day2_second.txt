@@ -1,0 +1,25 @@
+features dt=2026-10-02 path=data/features-day1.parquet rows=80
+zone sample=['0000', '0001', '0002'] dtype=string
+features dt=2026-10-03 path=data/features-day2.parquet rows=80
+zone sample=['0000', '0001', '0002'] dtype=string
+--- 1. features 2026-10-02
+feat_key=features/shifts/dt=2026-10-02/by-zone.parquet sha256=ea249b1652530b6acde61449292e1c3ce7fe7a0150e524f0a6037f838eaf0148 bytes=5892
+features_success=True
+FEATURES_OK
+--- 2. raw + staging 2026-10-03
+day=2026-10-03 bucket=ml-lab
+raw_key=raw/shifts/dt=2026-10-03/part-0001.csv sha256=d9ae7aebe365177fc2e34c2fd61485ac5d0419add6d0ce765f6e17a539ad54af bytes=2775725
+stg_key=staging/shifts/dt=2026-10-03/part-0001.parquet sha256=f0bd878f83d21a858e03d2443a0ba470b1c376537ad8b3c193c3d8b567afa6d5 bytes=298818
+success=True
+LAYERS_OK
+--- 3. features 2026-10-03
+feat_key=features/shifts/dt=2026-10-03/by-zone.parquet sha256=6b4853e29d4b6384662c97025628d116177254a016c92b1a7c21487525ade82f bytes=5893
+features_success=True
+FEATURES_OK
+--- 4. день 2026-10-02 на месте?
+raw/shifts/dt=2026-10-02/part-0001.csv exists=True
+staging/shifts/dt=2026-10-02/_SUCCESS exists=True
+features/shifts/dt=2026-10-02/_SUCCESS exists=True
+DAY10_STILL_THERE
+part-0001 count: raw=2 staging=2
+INDEPENDENT_OK

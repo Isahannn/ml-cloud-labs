@@ -1,0 +1,12 @@
+name: order_sum_6h
+entity: client_id
+as_of: момент, который передают в функцию
+window: "(as_of - 6 hours; as_of]"
+include_statuses: [delivered]
+missing_entity: null
+missing_events: 0
+forbid:
+  - datetime.now
+  - ноль вместо отсутствующего клиента
+  - hold и cancelled
+  - дозапись part в закрытый день

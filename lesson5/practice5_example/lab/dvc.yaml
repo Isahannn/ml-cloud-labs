@@ -1,0 +1,23 @@
+# Две стадии. Сырой parquet версионирует DVC, в Git попадают только dvc.yaml/dvc.lock/params.yaml.
+# Стадия train зависит от data/prepared, а не от сырья: смена train.max_depth
+# не перезапускает prepare.
+stages:
+  prepare:
+    cmd: python -m src.prepare
+    deps:
+      - src/prepare.py
+      - data/raw/orders.parquet
+    params:
+      - prepare.seed
+    outs:
+      - data/prepared
+  train:
+    cmd: python -m src.train_stage
+    deps:
+      - src/train_stage.py
+      - src/models.py
+      - data/prepared
+    params:
+      - train.max_depth
+    outs:
+      - models/delay.pkl

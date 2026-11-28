@@ -1,0 +1,9 @@
+{
+  "layer": "staging",
+  "dt": "2026-09-02",
+  "rows": 9,
+  "sha256": "a2480398c4e118423386ef0cdc47f2e713ff5b6607f7e560a415d3ce0bfafbaf",
+  "compression": "zstd",
+  "raw_step": "elt",
+  "staging_step": "etl"
+}

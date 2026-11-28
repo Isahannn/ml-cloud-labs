@@ -1,0 +1,20 @@
+stages:
+  prepare:
+    cmd: python -m src.prepare
+    deps:
+      - src/prepare.py
+      - data/raw/orders.parquet
+    params:
+      - prepare.seed
+    outs:
+      - data/prepared
+  train:
+    cmd: python -m src.train_stage
+    deps:
+      - src/train_stage.py
+      - src/models.py
+      - data/prepared
+    params:
+      - train.max_depth
+    outs:
+      - models/delay.pkl

@@ -1,0 +1,5 @@
+day=2026-10-02 bucket=ml-lab
+raw_key=raw/shifts/dt=2026-10-02/part-0001.csv sha256=b41087716aca5db6bfa331d63a68e0bae6ba7b306c93950aa38277b41469c40c bytes=2774534
+stg_key=staging/shifts/dt=2026-10-02/part-0001.parquet sha256=8986ec2a1f958ad7f01ce272424cd2619290deddb8846d25b0e286503642bad1 bytes=298686
+success=True
+LAYERS_OK

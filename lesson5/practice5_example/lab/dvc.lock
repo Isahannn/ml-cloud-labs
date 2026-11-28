@@ -1,0 +1,46 @@
+schema: '2.0'
+stages:
+  prepare:
+    cmd: python -m src.prepare
+    deps:
+    - path: data/raw/orders.parquet
+      hash: md5
+      md5: a944dc55aecce86746843d58a48d2645
+      size: 16726
+    - path: src/prepare.py
+      hash: md5
+      md5: 46fd8712965d0086cf3e0df4b75d5501
+      size: 679
+    params:
+      params.yaml:
+        prepare.seed: 3026
+    outs:
+    - path: data/prepared
+      hash: md5
+      md5: 4502a1c8d52d69287a8a05a6501df05a.dir
+      size: 19638
+      nfiles: 3
+  train:
+    cmd: python -m src.train_stage
+    deps:
+    - path: data/prepared
+      hash: md5
+      md5: 4502a1c8d52d69287a8a05a6501df05a.dir
+      size: 19638
+      nfiles: 3
+    - path: src/models.py
+      hash: md5
+      md5: 2244e76a8281fda15fa57630ef5230e8
+      size: 679
+    - path: src/train_stage.py
+      hash: md5
+      md5: f0afe1da3e2a1ebb9092a1517db707e4
+      size: 590
+    params:
+      params.yaml:
+        train.max_depth: 2
+    outs:
+    - path: models/delay.pkl
+      hash: md5
+      md5: 98f96a94d0faa6b4d68a6b4d5725592e
+      size: 2233

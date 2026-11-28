@@ -1,0 +1,18 @@
+schema:
+courier_id: string
+shift_date: string
+hub: string
+stops: int64
+km: int64
+note: string
+night: bool
+zone: string
+-- schema metadata --
+pandas: '{"index_columns": [], "column_indexes": [], "columns": [{"name":' + 953
+row_groups=4
+csv_bytes=2774534
+parquet_bytes=298686
+columns=['stops', 'hub', 'km']
+rows csv=40000 parquet=40000
+csv_s=[0.030687541991937906, 0.0210300000035204, 0.0198814999894239] median=0.0210
+parquet_s=[0.0063535000081174076, 0.006207166996318847, 0.006511792016681284] median=0.0064

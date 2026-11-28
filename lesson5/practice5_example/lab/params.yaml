@@ -1,0 +1,4 @@
+prepare:
+  seed: 3026
+train:
+  max_depth: 2

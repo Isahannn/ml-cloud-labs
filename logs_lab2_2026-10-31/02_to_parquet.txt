@@ -1,0 +1,13 @@
+courier_id: string
+shift_date: string
+hub: string
+stops: int64
+km: int64
+note: string
+night: bool
+zone: string
+-- schema metadata --
+pandas: '{"index_columns": [], "column_indexes": [], "columns": [{"name":' + 953
+row_groups=4
+wrote data/shifts.parquet bytes=298686
+wrote data/metadata.json

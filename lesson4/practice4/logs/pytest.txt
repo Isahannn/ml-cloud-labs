@@ -1,0 +1,8 @@
+..........                                                               [100%]
+=============================== warnings summary ===============================
+lab/tests/test_student.py: 13 warnings
+  /Users/isahan/Desktop/Машинное обучение в облаке/lesson4/practice4/common.py:61: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+    (pd.Timestamp(snapshot) + pd.Timedelta(days=int(days))).date()
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+10 passed, 13 warnings in 1.47s

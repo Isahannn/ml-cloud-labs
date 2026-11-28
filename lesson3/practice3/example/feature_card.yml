@@ -1,0 +1,10 @@
+name: txn_sum_asof
+entity: user_id
+formula: сумма amount со статусом ok и event_time <= as_of
+forbid:
+  - status hold
+  - события после as_of
+  - datetime.now в границе окна
+note: >
+  На показе левая граница не нужна: на слайде сравнивают 150 и 350.
+  В лабораторной то же правило, но окно уже (as_of − 6 часов; as_of].

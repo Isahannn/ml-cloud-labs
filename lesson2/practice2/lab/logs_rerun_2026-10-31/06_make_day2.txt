@@ -1,0 +1,1 @@
+wrote data/shifts-day2.csv rows=40000 bytes=2775725 seed=44

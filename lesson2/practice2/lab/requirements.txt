@@ -1,0 +1,8 @@
+boto3==1.35.36
+moto[s3]==5.0.18
+pytest==8.3.3
+python-dotenv==1.0.1
+pandas==2.2.3
+pyarrow==17.0.0
+numpy==2.0.2
+cryptography==43.0.3

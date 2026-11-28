@@ -1,0 +1,1 @@
+LAB_OK {"variant": 2, "case": "Музыкальная подписка", "model": "logreg", "threshold": 0.22, "test_once": {"auc": 0.7043, "cost": 11124}, "artifacts": "/Users/isahan/Desktop/Машинное обучение в облаке/lesson4/practice4/artifacts"}

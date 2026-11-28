@@ -1,0 +1,54 @@
+{
+  "run_id": "lecture4-student-lab-v02",
+  "created_at_utc": "2026-11-13T20:24:42.152996+00:00",
+  "python": "3.12.12",
+  "sklearn": "1.9.1",
+  "data_sha": "1914ed4117e2d7da",
+  "features": [
+    "tenure",
+    "traffic_drop",
+    "had_ticket",
+    "monthly_fee",
+    "is_monthly"
+  ],
+  "model": "logreg",
+  "threshold": 0.22,
+  "cost_matrix": {
+    "fn": 72,
+    "fp": 9
+  },
+  "split": {
+    "train": "2026-01",
+    "valid": "2026-02",
+    "test": "2026-03"
+  },
+  "metrics": {
+    "validation": {
+      "logreg": {
+        "auc": 0.7278,
+        "cost_at_050": 15354,
+        "threshold": 0.22,
+        "cost_at_chosen": 9585
+      },
+      "hist_gradient_boosting": {
+        "auc": 0.6574,
+        "cost_at_050": 14436,
+        "threshold": 0.2,
+        "cost_at_chosen": 11223
+      }
+    },
+    "test_once": {
+      "auc": 0.7043,
+      "cost": 11124
+    }
+  },
+  "resource_plan": {
+    "projected_rows": 3500000,
+    "projected_columns": 64,
+    "estimated_table_gb_float32": 4.172,
+    "estimated_table_gb_float64": 8.345,
+    "runtime": "single CPU node",
+    "gpu": false,
+    "distributed": false
+  }
+}

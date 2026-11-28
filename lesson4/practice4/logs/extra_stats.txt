@@ -1,0 +1,12 @@
+train rows 1251 churn 221 rate 0.177
+valid rows 1251 churn 239 rate 0.191
+test rows 1251 churn 275 rate 0.220
+valid: offer nobody cost 17208 | offer everyone cost 9108
+logreg valid cost curve: {0.2: 9657, 0.22: 9585, 0.24: 10341, 0.26: 10953, 0.28: 11241, 0.3: 12006, 0.32: 12456, 0.34: 12870, 0.36: 13104}
+at 0.22 FN 104 FP 233 TP 135
+test at 0.22 FN 126 FP 228 TP 149
+test: offer nobody 19800 offer everyone 8784
+golden 7712 march p=0.797 y=1
+bytes 8 raw GiB 1.669 x5 GiB 8.345
+bytes 4 raw GiB 0.834 x5 GiB 4.172
+forbidden in X: set()
